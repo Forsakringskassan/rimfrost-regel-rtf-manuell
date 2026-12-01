@@ -26,7 +26,7 @@ public class RtfManuellPostDataTest extends AbstractRegelManuellTest
    void post_data_done_should_update_handlaggning_uppgift_avslutad(String handlaggningId)
          throws JsonProcessingException
    {
-      regelKafkaConnector.sendRegelRequest(handlaggningId);
+      regelKafkaConnector.sendRegelRequest(WireMockRtfManuell.getWireMockServer().baseUrl(), handlaggningId);
       waitForRegelManuellReady(handlaggningId);
       //
       // clear wiremock requests
@@ -53,7 +53,7 @@ public class RtfManuellPostDataTest extends AbstractRegelManuellTest
    })
    void post_data_done_should_update_oul_status(String handlaggningId, String uppgiftId) throws OulServiceException
    {
-      regelKafkaConnector.sendRegelRequest(handlaggningId);
+      regelKafkaConnector.sendRegelRequest(WireMockRtfManuell.getWireMockServer().baseUrl(), handlaggningId);
       waitForRegelManuellReady(handlaggningId);
       //
       // mock POST done operation from portal FE

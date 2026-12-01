@@ -27,7 +27,7 @@ public class RtfManuellSequenceTest extends AbstractRegelManuellTest
    })
    void full_sequence_should_create_regel_response(String handlaggningId)
    {
-      regelKafkaConnector.sendRegelRequest(handlaggningId);
+      regelKafkaConnector.sendRegelRequest(WireMockRtfManuell.getWireMockServer().baseUrl(), handlaggningId);
       //
       // Verify GET handläggning requested
       //
