@@ -2,6 +2,16 @@
 
 Changelog of rimfrost-regel-rtf-manuell.
 
+## 1.5.0 (2026-12-02)
+
+### Features
+
+-  Bump dependencies ([6a594](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell/commit/6a59440ff5c23e3) Lars Persson)  
+
+### Dependency updates
+
+- update forsakringskassan/rimfrost-framework-regel action to v1.7.0 ([324aa](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell/commit/324aaf3c5ef5612) renovate[bot])  
+- update dependency org.awaitility:awaitility to v4.4.0 ([812ac](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell/commit/812acecbf88389e) renovate[bot])  
 ## 1.4.3 (2026-11-25)
 
 ### Bug Fixes
