@@ -23,7 +23,7 @@ public class RtfManuellGetDataTest extends AbstractRegelManuellTest
    })
    void get_data_should_contain_handlaggning_id(String handlaggningId)
    {
-      regelKafkaConnector.sendRegelRequest(handlaggningId);
+      regelKafkaConnector.sendRegelRequest(WireMockRtfManuell.getWireMockServer().baseUrl(), handlaggningId);
       waitForRegelManuellReady(handlaggningId);
       var getDataResponse = sendGetRtfManuell(handlaggningId);
       Assertions.assertEquals(handlaggningId, getDataResponse.getHandlaggningId().toString());
@@ -36,7 +36,7 @@ public class RtfManuellGetDataTest extends AbstractRegelManuellTest
    })
    void get_data_should_contain_ersattningar(String handlaggningId)
    {
-      regelKafkaConnector.sendRegelRequest(handlaggningId);
+      regelKafkaConnector.sendRegelRequest(WireMockRtfManuell.getWireMockServer().baseUrl(), handlaggningId);
       waitForRegelManuellReady(handlaggningId);
       var getDataResponse = sendGetRtfManuell(handlaggningId);
       Assertions.assertEquals(1, getDataResponse.getErsattningar().size());
@@ -59,7 +59,7 @@ public class RtfManuellGetDataTest extends AbstractRegelManuellTest
    })
    void get_data_should_contain_kund(String handlaggningId)
    {
-      regelKafkaConnector.sendRegelRequest(handlaggningId);
+      regelKafkaConnector.sendRegelRequest(WireMockRtfManuell.getWireMockServer().baseUrl(), handlaggningId);
       waitForRegelManuellReady(handlaggningId);
       var getDataResponse = sendGetRtfManuell(handlaggningId);
       Assertions.assertEquals(RtfManuellTestData.KUND_FORNAMN, getDataResponse.getKund().getFornamn());
@@ -73,7 +73,7 @@ public class RtfManuellGetDataTest extends AbstractRegelManuellTest
    })
    void get_data_should_contain_kund_information_set_to_null_when_folkbokforing_information_not_found(String handlaggningId)
    {
-      regelKafkaConnector.sendRegelRequest(handlaggningId);
+      regelKafkaConnector.sendRegelRequest(WireMockRtfManuell.getWireMockServer().baseUrl(), handlaggningId);
       waitForRegelManuellReady(handlaggningId);
       var getDataResponse = sendGetRtfManuell(handlaggningId);
       Assertions.assertNull(getDataResponse.getKund().getFornamn());
@@ -88,7 +88,7 @@ public class RtfManuellGetDataTest extends AbstractRegelManuellTest
    })
    void get_data_should_contain_beslutsutfall(String handlaggningId)
    {
-      regelKafkaConnector.sendRegelRequest(handlaggningId);
+      regelKafkaConnector.sendRegelRequest(WireMockRtfManuell.getWireMockServer().baseUrl(), handlaggningId);
       waitForRegelManuellReady(handlaggningId);
       var getDataResponse = sendGetRtfManuell(handlaggningId);
       Assertions.assertEquals(Beslutsutfall.FU,
