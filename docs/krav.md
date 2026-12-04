@@ -2,7 +2,7 @@
 
 ## 1. Bakgrund och syfte
 
-Tjänsten utför en manuell regelkontroll som avgör om en kund har rätt till VAH-försäkring (Vård av husdjur). När ett ärende kräver manuell handläggning initieras tjänsten av kundbehovsflödet via ett asynkront meddelande. En ansvarig handläggare tar sedan del av kundens uppgifter — folkbokföringsdata och anställningsinformation — och registrerar ett beslut per ersättningspost. När samtliga poster har bedömts och handläggaren markerar ärendet som klart skickas ett regelsvar tillbaka till det anropande systemet.
+Tjänsten utför en manuell regelkontroll som avgör om en kund har rätt till ersättning. Regeln används av flera förmåner, i dag VAH (Vård av husdjur) och VAB (Vård av boskap). När ett ärende kräver manuell handläggning initieras tjänsten av kundbehovsflödet via ett asynkront meddelande. En ansvarig handläggare tar sedan del av kundens uppgifter — folkbokföringsdata och anställningsinformation — och registrerar ett beslut per ersättningspost. När samtliga poster har bedömts och handläggaren markerar ärendet som klart skickas ett regelsvar tillbaka till det anropande systemet.
 
 Lagstöd: Husdjursbalken, kap. 3, § 5, st. 1, p. 4 (gäller fr.o.m. 2010-02-11).
 
@@ -58,6 +58,10 @@ Lagstöd: Husdjursbalken, kap. 3, § 5, st. 1, p. 4 (gäller fr.o.m. 2010-02-11)
 - **FR-05.2** Om folkbokföringstjänsten returnerar ett oväntat fel ska tjänsten returnera statuskod 500 till anroparen.
 - **FR-05.3** Om arbetsgivartjänsten är otillgänglig ska tjänsten returnera statuskod 503 till anroparen.
 - **FR-05.4** Om arbetsgivartjänsten returnerar ett oväntat fel ska tjänsten returnera statuskod 500 till anroparen.
+
+### FR-06 — Uppgiftens namn
+
+- **FR-06.1** Uppgiften ska heta "Bedöm rätt till ersättning" (`specifikation.namn` i `config.yaml`), oavsett förmån. Namnet blir uppgiftens regel i OUL och visas i handläggarportalen och i admin. (DBG-FR-04.1, FKPOC-1573)
 
 ---
 

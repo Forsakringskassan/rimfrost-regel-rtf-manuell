@@ -7,7 +7,7 @@ uppgift:
 specifikation:
   id: a42ffaed-2f20-47e8-8499-f2f79ae2f45f
   version: 1
-  namn: "Har kunden rätt till VAH?"
+  namn: "Bedöm rätt till ersättning"
   uppgiftbeskrivning: "Kontrollerar om kunden har varit frånvarande från sitt arbete"
   verksamhetslogik: C
   roll: ANSVARIG_HANDLAGGARE
