@@ -4,22 +4,17 @@ import org.junit.jupiter.api.Test;
 import se.fk.rimfrost.framework.regel.integration.config.YamlConfigLoader;
 import se.fk.rimfrost.framework.regel.logic.config.RegelConfig;
 
-import java.io.FileNotFoundException;
-import java.nio.file.Path;
-
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
- * Kontrollerar den driftsatta config.yaml (testerna i övrigt använder config-test.yaml).
+ * Kontrollerar den driftsatta config.yaml från classpath (testerna i övrigt använder config-test.yaml).
  */
 class RtfManuellConfigTest
 {
-   private static final Path CONFIG_PATH = Path.of("src/main/resources/config.yaml");
-
    @Test
-   void uppgiftensNamnArNeutraltForAllaFormaner() throws FileNotFoundException
+   void uppgiftensNamnArNeutraltForAllaFormaner()
    {
-      RegelConfig config = YamlConfigLoader.loadFromFile(CONFIG_PATH, RegelConfig.class);
+      RegelConfig config = YamlConfigLoader.loadFromClasspath("config.yaml", RegelConfig.class);
 
       assertEquals("Bedöm rätt till ersättning", config.getSpecifikation().getNamn());
    }
