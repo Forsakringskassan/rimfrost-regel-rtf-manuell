@@ -2,7 +2,7 @@
 
 ## 1. Översikt
 
-Quarkus 3.x-tjänst (Java 21) som implementerar en manuell regelkontroll för rätt till VAH-försäkring. Tjänsten exponerar ett REST-API (2 endpoints) för handläggarportalen och kommunicerar asynkront med omgivande system via Kafka (3 inkommande + 1 utgående topic). Tillstånd lagras i PostgreSQL via Panache JPA, med Flyway för schemamigrationer.
+Quarkus 3.x-tjänst (Java 21) som implementerar en manuell regelkontroll för rätt till ersättning (används av VAH och VAB). Tjänsten exponerar ett REST-API (2 endpoints) för handläggarportalen och kommunicerar asynkront med omgivande system via Kafka (3 inkommande + 1 utgående topic). Tillstånd lagras i PostgreSQL via Panache JPA, med Flyway för schemamigrationer.
 
 ---
 
