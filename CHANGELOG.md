@@ -2,6 +2,17 @@
 
 Changelog of rimfrost-regel-rtf-manuell.
 
+## 1.5.1 (2026-12-08)
+
+### Bug Fixes
+
+-  åtgärda review-kommentarer (FKPOC-1573) ([8c8f6](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell/commit/8c8f6c737db0d8b) LisaWedin_Ductus)  
+-  rename task to "Bedöm rätt till ersättning" (FKPOC-1573) ([b18c7](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell/commit/b18c78bd06b0d3b) LisaWedin_Ductus)  
+
+### Dependency updates
+
+- update forsakringskassan/rimfrost-framework-regel action to v1.7.2 ([d0986](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell/commit/d0986dc0330980b) renovate[bot])  
+- update forsakringskassan/rimfrost-framework-regel action to v1.7.1 ([c810e](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell/commit/c810e04cc2040c1) renovate[bot])  
 ## 1.5.0 (2026-12-02)
 
 ### Features
