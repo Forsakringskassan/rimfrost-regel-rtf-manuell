@@ -2,6 +2,22 @@
 
 Changelog of rimfrost-regel-rtf-manuell.
 
+## 1.6.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([cebb7](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell/commit/cebb763a812b719) Ulf Slunga)  
+-  lägg till dep-check workflow för interna beroenden ([b3f5b](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell/commit/b3f5b722766241f) Ulf Slunga)  
+
+### Bug Fixes
+
+-  **deps**  update dependency se.fk.rimfrost.adapter.folkbokford:rimfrost-adapter-folkbokford to v1.1.9 ([f6211](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell/commit/f6211d7e9d11db9) renovate[bot])  
+
+### Dependency updates
+
+- update dependency org.awaitility:awaitility to v4.4.1 ([b5add](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell/commit/b5add92adc55f0d) renovate[bot])  
+- update dependency org.wiremock:wiremock to v3.13.3 ([69743](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell/commit/69743ec294c926b) renovate[bot])  
+- update forsakringskassan/.github digest to 28e041c ([39022](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell/commit/39022693bbcbabc) renovate[bot])  
 ## 1.5.1 (2026-12-08)
 
 ### Bug Fixes
