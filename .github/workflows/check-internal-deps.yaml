@@ -5,7 +5,7 @@ on:
 
 jobs:
   check-internal-deps:
-    uses: Forsakringskassan/rimfrost-workflows/.github/workflows/check-internal-deps.yaml@main
+    uses: Forsakringskassan/rimfrost-workflows/.github/workflows/check-internal-deps.yaml@039d1e93e5a2f39374257054e7a2029ae481655e # main
     permissions:
       contents: read
       packages: read
